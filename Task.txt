@@ -1,0 +1,11 @@
+Task: Create a simple text-based Russian Roulette game in Python. 
+The game should randomly determine if the player wins or loses based on a six-chamber revolver with one bullet. 
+The player should be able to choose to play again after each round.
+Here is a simple implementation of the Russian Roulette game in Python:
+This code defines a game that simulates the Russian Roulette game.
+ It randomly determines the position of the bullet and allows the player to spin the cylinder and pull the trigger.
+The player can choose to play again after each round. The game continues until the player gets "shot" or decides to stop playing.
+
+
+
+
